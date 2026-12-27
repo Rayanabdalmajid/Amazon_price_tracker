@@ -10,7 +10,7 @@ my_email = os.getenv("EMAIL_ADDRESS")
 my_password = os.getenv("EMAIL_PASSWORD")
 smtp_address = os.getenv("SMTP_ADDRESS")
 
-
+# add the url of whichever product you want to track
 URL = "https://www.amazon.com/newline-Autofocus-Correction-NewEye-62/dp/B0DSJ8WYBM/ref=sxin_16_pa_sp_search_thematic-asin_sspa?cv_ct_cx=web%2Bcam&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-2-925d4041-2745-4edd-b995-62e9e595df4e-spons&aref=aNdOdv5MnB&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM"
 # I used headers to make my request more human like
 headers_dict = {
